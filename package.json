@@ -1,0 +1,29 @@
+{
+  "name": "roomfit",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.19.0",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "pnpm --filter @roomfit/web build",
+    "e2e": "playwright test",
+    "format": "prettier --write \"apps/**/*.{html,css,ts,tsx,json}\" \"packages/**/*.{ts,json}\" \"tests/**/*.ts\" \"*.{json,js,yaml,yml}\"",
+    "format:check": "prettier --check \"apps/**/*.{html,css,ts,tsx,json}\" \"packages/**/*.{ts,json}\" \"tests/**/*.ts\" \"*.{json,js,yaml,yml}\"",
+    "lint": "eslint . --max-warnings 0",
+    "test": "pnpm --recursive --if-present test",
+    "typecheck": "pnpm --recursive --if-present typecheck"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.62.1",
+    "eslint": "10.9.1",
+    "globals": "17.11.0",
+    "prettier": "3.9.6",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.68.0",
+    "vitest": "4.1.11"
+  }
+}

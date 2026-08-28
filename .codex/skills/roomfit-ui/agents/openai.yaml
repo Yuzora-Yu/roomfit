@@ -1,0 +1,4 @@
+interface:
+  display_name: "RoomFit UI"
+  short_description: "Build human-first RoomFit interactions"
+  default_prompt: "Use $roomfit-ui to implement this RoomFit interface with contextual controls, plain Japanese copy, and trustworthy spatial interaction."

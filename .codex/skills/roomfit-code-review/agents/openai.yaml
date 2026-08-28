@@ -1,0 +1,4 @@
+interface:
+  display_name: "RoomFit Code Review"
+  short_description: "Review RoomFit correctness before merge"
+  default_prompt: "Use $roomfit-code-review to audit the current RoomFit changes for dimensional, domain, persistence, undo, and UX regressions."

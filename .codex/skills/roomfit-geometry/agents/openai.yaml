@@ -1,0 +1,4 @@
+interface:
+  display_name: "RoomFit Geometry"
+  short_description: "Protect real-world spatial correctness"
+  default_prompt: "Use $roomfit-geometry to implement or review this RoomFit spatial change with deterministic millimeter-based tests."

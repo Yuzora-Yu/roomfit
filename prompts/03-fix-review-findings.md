@@ -1,0 +1,1 @@
+Read the review findings from the current conversation and fix the accepted findings only. Preserve task scope and RoomFit invariants. Add regression tests for any geometry/domain bug. Re-run the relevant verification suite and report results.
